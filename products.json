@@ -1,0 +1,37 @@
+[
+    {
+        "name": "Mobile",
+        "desc": "Black Mobile",
+        "price": 200000,
+        "brand": "Samsung",
+        "category": "Electronics"
+    },
+    {
+        "name": "TV",
+        "desc": "White Mobile",
+        "price": 150000,
+        "brand": "Xiaomi",
+        "category": "Electronics"
+    },
+    {
+        "name": "Charger",
+        "desc": "White Charger",
+        "price": 5000,
+        "brand": "Anker",
+        "category": "Electronics"
+    },
+    {
+        "name": "Bottle",
+        "desc": "Black Bottle",
+        "price": 1000,
+        "brand": "Always",
+        "category": "Utensils"
+    },
+    {
+        "name": "Bottle",
+        "desc": "Black Bottle",
+        "price": 1000,
+        "brand": "Always",
+        "category": "Utensils"
+    }
+]
